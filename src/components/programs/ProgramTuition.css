@@ -1,0 +1,70 @@
+.prog-tuition {
+  padding: clamp(1.75rem, 3vw, 2.25rem);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-chocolate-border);
+  border-top: 3px solid var(--color-orange-red);
+  border-radius: var(--radius-sm);
+}
+
+.prog-tuition__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-orange-red);
+}
+
+.prog-tuition__title {
+  margin-top: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-chocolate);
+}
+
+.prog-tuition__lead {
+  margin-top: 0.75rem;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--color-chocolate-muted);
+}
+
+.prog-tuition__demo-box {
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  background-color: var(--color-warm-grey-soft);
+  border-radius: var(--radius-sm);
+}
+
+.prog-tuition__tag {
+  display: inline-block;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-orange-red);
+}
+
+.prog-tuition__range {
+  margin-top: 0.35rem;
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--color-chocolate);
+}
+
+.prog-tuition__note {
+  margin-top: 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--color-chocolate);
+}
+
+.prog-tuition__note-icon {
+  color: var(--color-orange-red);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}

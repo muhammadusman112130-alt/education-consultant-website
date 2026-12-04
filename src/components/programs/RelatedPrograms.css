@@ -1,0 +1,26 @@
+.related-programs {
+  background-color: var(--color-warm-grey);
+  padding-block: var(--section-padding-y);
+}
+
+.related-programs__header {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.related-programs__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .related-programs__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .related-programs__grid {
+    grid-template-columns: 1fr;
+  }
+}

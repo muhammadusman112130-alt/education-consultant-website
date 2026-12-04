@@ -1,0 +1,63 @@
+.country-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.country-search__icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--color-chocolate-muted);
+  pointer-events: none;
+}
+
+.country-search__input {
+  width: 100%;
+  height: 48px;
+  padding: 0 2.75rem 0 2.75rem;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-chocolate-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.9375rem;
+  color: var(--color-chocolate);
+  transition: border-color var(--transition-fast);
+}
+
+.country-search__input::placeholder {
+  color: var(--color-chocolate-muted);
+}
+
+.country-search__input:focus {
+  outline: none;
+  border-color: var(--color-orange-red);
+}
+
+/* Hide browser native search cancel icon so our accessible button stays clean */
+.country-search__input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.country-search__clear {
+  position: absolute;
+  right: 0.625rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-warm-grey-soft);
+  color: var(--color-chocolate);
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.country-search__clear:hover {
+  background-color: var(--color-orange-red);
+  color: var(--color-white);
+}

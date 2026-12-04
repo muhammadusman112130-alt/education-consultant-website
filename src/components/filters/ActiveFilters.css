@@ -1,0 +1,105 @@
+.active-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--color-chocolate-border);
+}
+
+.active-filters__label {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-chocolate-muted);
+  margin-right: 0.25rem;
+}
+
+.active-filters__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.active-filters__chip {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 100%;
+  min-height: 36px;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-chocolate-border);
+  background-color: var(--color-white);
+  color: var(--color-chocolate);
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.active-filters__chip:hover {
+  border-color: var(--color-orange-red);
+  background-color: rgba(255, 75, 43, 0.08);
+}
+
+.active-filters__chip:focus-visible {
+  outline: 2px solid var(--color-orange-red);
+  outline-offset: 2px;
+}
+
+.active-filters__chip-key {
+  color: var(--color-chocolate-muted);
+  font-weight: 500;
+}
+
+.active-filters__chip-val {
+  color: var(--color-chocolate);
+  font-weight: 600;
+}
+
+.active-filters__chip-icon {
+  color: var(--color-orange-red);
+  margin-left: 0.1rem;
+}
+
+.active-filters__clear-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: auto;
+  padding: 0.35rem 0.7rem;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: transparent;
+  color: var(--color-orange-red);
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.active-filters__clear-all:hover {
+  background-color: rgba(255, 75, 43, 0.08);
+  color: var(--color-chocolate);
+}
+
+.active-filters__clear-all:focus-visible {
+  outline: 2px solid var(--color-orange-red);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .active-filters__clear-all {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,60 @@
+.contact-cta {
+  background-color: var(--color-chocolate);
+  color: var(--color-white);
+  padding-block: clamp(4.5rem, 8vw, 6.5rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.contact-cta__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+.contact-cta__content {
+  max-width: 40rem;
+}
+
+.contact-cta__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-orange-red);
+  margin-bottom: 0.875rem;
+}
+
+.contact-cta__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--color-white);
+}
+
+.contact-cta__description {
+  margin-top: 1rem;
+  font-size: clamp(1rem, 1.35vw, 1.125rem);
+  line-height: 1.68;
+  color: var(--color-warm-grey);
+}
+
+.contact-cta__action {
+  flex-shrink: 0;
+}
+
+@media (max-width: 820px) {
+  .contact-cta__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 540px) {
+  .contact-cta__action,
+  .contact-cta__action .btn {
+    width: 100%;
+  }
+}

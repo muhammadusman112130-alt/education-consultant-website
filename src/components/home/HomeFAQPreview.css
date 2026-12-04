@@ -1,0 +1,27 @@
+.home-faq-preview {
+  background-color: var(--color-warm-grey);
+  padding-block: var(--section-padding-y);
+}
+
+.home-faq-preview__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr);
+  gap: clamp(2.5rem, 6vw, 5rem);
+  align-items: start;
+}
+
+.home-faq-preview__action {
+  margin-top: 2rem;
+}
+
+.home-faq-preview__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+@media (max-width: 960px) {
+  .home-faq-preview__grid {
+    grid-template-columns: 1fr;
+  }
+}

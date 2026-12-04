@@ -1,0 +1,39 @@
+.about-team {
+  background-color: var(--color-white);
+  padding-block: var(--section-padding-y);
+}
+
+.about-team__placeholder {
+  margin-top: 2.25rem;
+  padding: clamp(2rem, 4vw, 3.25rem);
+  background-color: var(--color-warm-grey-soft);
+  border: 1px dashed var(--color-chocolate-border);
+  border-radius: var(--radius-sm);
+  max-width: 48rem;
+}
+
+.about-team__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-chocolate);
+  color: var(--color-white);
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.125rem;
+}
+
+.about-team__heading {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-chocolate);
+}
+
+.about-team__text {
+  margin-top: 0.625rem;
+  font-size: 0.96875rem;
+  line-height: 1.65;
+  color: var(--color-chocolate-muted);
+}

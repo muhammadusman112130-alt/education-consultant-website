@@ -1,0 +1,50 @@
+:root {
+  /* Brand Color Palette */
+  --color-chocolate: #33191A;
+  --color-warm-grey: #BEB8B2;
+  --color-orange-red: #FF4B2B;
+  --color-white: #FFFFFF;
+
+  /* Derived Surface & Text Tokens (strictly from brand palette) */
+  --color-chocolate-overlay: rgba(51, 25, 26, 0.72);
+  --color-chocolate-deep: rgba(51, 25, 26, 0.92);
+  --color-chocolate-muted: rgba(51, 25, 26, 0.78);
+  --color-chocolate-border: rgba(51, 25, 26, 0.14);
+  --color-warm-grey-soft: rgba(190, 184, 178, 0.35);
+  --color-white-muted: rgba(255, 255, 255, 0.82);
+  --color-white-subtle: rgba(255, 255, 255, 0.16);
+  --color-orange-red-hover: #E03E20;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1280px;
+  --container-padding: clamp(1rem, 4vw, 3rem);
+  --section-padding-y: clamp(4.5rem, 8vw, 7rem);
+  --navbar-height: 80px;
+
+  /* Radii (used sparingly for clean editorial framing) */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  /* Transitions */
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 600ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-overlay: 10;
+  --z-navbar: 100;
+  --z-drawer: 120;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --navbar-height: 72px;
+    --section-padding-y: clamp(3.25rem, 7vw, 4.75rem);
+  }
+}

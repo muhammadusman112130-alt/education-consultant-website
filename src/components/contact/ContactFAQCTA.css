@@ -1,0 +1,61 @@
+.contact-faq-cta {
+  background-color: var(--color-warm-grey);
+  padding-block: clamp(3rem, 5vw, 4.5rem);
+}
+
+.contact-faq-cta__box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-chocolate-border);
+  border-left: 4px solid var(--color-orange-red);
+  border-radius: var(--radius-sm);
+}
+
+.contact-faq-cta__content {
+  max-width: 38rem;
+}
+
+.contact-faq-cta__eyebrow {
+  font-size: 0.725rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-orange-red);
+}
+
+.contact-faq-cta__title {
+  margin-top: 0.45rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.125rem);
+  font-weight: 700;
+  color: var(--color-chocolate);
+}
+
+.contact-faq-cta__text {
+  margin-top: 0.5rem;
+  font-size: 0.96875rem;
+  line-height: 1.65;
+  color: var(--color-chocolate-muted);
+}
+
+.contact-faq-cta__action {
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .contact-faq-cta__box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 540px) {
+  .contact-faq-cta__action,
+  .contact-faq-cta__action .btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,113 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  max-width: 100%;
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn__icon {
+  display: inline-flex;
+  align-items: center;
+  transition: transform var(--transition-fast);
+}
+
+.btn:hover .btn__icon {
+  transform: translateX(3px);
+}
+
+/* Sizes */
+.btn--sm {
+  padding: 0.5625rem 1.125rem;
+  font-size: 0.875rem;
+}
+
+.btn--md {
+  padding: 0.8125rem 1.5rem;
+  font-size: 0.9375rem;
+}
+
+.btn--lg {
+  padding: 1rem 1.875rem;
+  font-size: 1rem;
+}
+
+/* Variants */
+.btn--primary {
+  background-color: var(--color-orange-red);
+  color: var(--color-white);
+  border-color: var(--color-orange-red);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-orange-red-hover);
+  border-color: var(--color-orange-red-hover);
+}
+
+.btn--outline-light {
+  background-color: transparent;
+  color: var(--color-white);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.btn--outline-light:hover {
+  background-color: var(--color-white);
+  color: var(--color-chocolate);
+  border-color: var(--color-white);
+}
+
+.btn--outline-dark {
+  background-color: transparent;
+  color: var(--color-chocolate);
+  border-color: var(--color-chocolate);
+}
+
+.btn--outline-dark:hover {
+  background-color: var(--color-chocolate);
+  color: var(--color-white);
+}
+
+.btn--dark {
+  background-color: var(--color-chocolate);
+  color: var(--color-white);
+  border-color: var(--color-chocolate);
+}
+
+.btn--dark:hover {
+  background-color: var(--color-orange-red);
+  border-color: var(--color-orange-red);
+}
+
+@media (max-width: 768px) {
+  .btn {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 540px) {
+  .btn {
+    white-space: normal;
+    text-align: center;
+    line-height: 1.35;
+  }
+
+  .btn--lg {
+    padding: 0.875rem 1.375rem;
+  }
+}

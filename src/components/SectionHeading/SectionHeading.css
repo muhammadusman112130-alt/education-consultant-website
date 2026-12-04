@@ -1,0 +1,63 @@
+.section-heading {
+  max-width: 44rem;
+}
+
+.section-heading--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.section-heading__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-orange-red);
+  margin-bottom: 0.875rem;
+}
+
+.section-heading__eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 1.5px;
+  background-color: var(--color-orange-red);
+}
+
+.section-heading--center .section-heading__eyebrow::before {
+  display: none;
+}
+
+.section-heading__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.125rem);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.015em;
+}
+
+.section-heading--dark .section-heading__title {
+  color: var(--color-chocolate);
+}
+
+.section-heading--light .section-heading__title {
+  color: var(--color-white);
+}
+
+.section-heading__description {
+  margin-top: 1.125rem;
+  font-size: clamp(1rem, 1.3vw, 1.125rem);
+  line-height: 1.7;
+}
+
+.section-heading--dark .section-heading__description {
+  color: var(--color-chocolate-muted);
+}
+
+.section-heading--light .section-heading__description {
+  color: var(--color-white-muted);
+}

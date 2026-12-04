@@ -1,0 +1,29 @@
+.cons-workspace {
+  background-color: var(--color-warm-grey);
+  padding-block: var(--section-padding-y);
+}
+
+.cons-workspace__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.72fr);
+  gap: clamp(2rem, 4.5vw, 3.5rem);
+  align-items: start;
+}
+
+.cons-workspace__side-col {
+  position: sticky;
+  top: calc(var(--navbar-height) + 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .cons-workspace__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cons-workspace__side-col {
+    position: static;
+  }
+}

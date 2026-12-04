@@ -1,0 +1,132 @@
+.study-path {
+  background-color: var(--color-chocolate);
+  color: var(--color-white);
+  padding-block: var(--section-padding-y);
+}
+
+.study-path__header {
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.study-path__form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1.25rem;
+  align-items: end;
+  background-color: var(--color-white);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: var(--radius-sm);
+}
+
+.study-path__controls {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.125rem;
+}
+
+.study-path__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.study-path__label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-chocolate);
+}
+
+.study-path__select-wrap {
+  position: relative;
+}
+
+.study-path__select {
+  width: 100%;
+  appearance: none;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-warm-grey);
+  border-radius: var(--radius-sm);
+  padding: 0.875rem 2.5rem 0.875rem 1rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-chocolate);
+  cursor: pointer;
+  transition: border-color var(--transition-fast);
+}
+
+.study-path__select:hover,
+.study-path__select:focus {
+  border-color: var(--color-orange-red);
+}
+
+.study-path__chevron {
+  position: absolute;
+  right: 0.875rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-chocolate);
+  pointer-events: none;
+}
+
+.study-path__submit {
+  height: 50px;
+}
+
+.study-path__result {
+  margin-top: 1.25rem;
+  background-color: var(--color-warm-grey);
+  color: var(--color-chocolate);
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+}
+
+.study-path__result-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  flex: 1 1 20rem;
+}
+
+.study-path__result-icon {
+  color: var(--color-orange-red);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.study-path__result-text {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.study-path__result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 1120px) {
+  .study-path__form {
+    grid-template-columns: 1fr;
+  }
+
+  .study-path__controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .study-path__submit {
+    width: 100%;
+  }
+}
+
+@media (max-width: 580px) {
+  .study-path__controls {
+    grid-template-columns: 1fr;
+  }
+}

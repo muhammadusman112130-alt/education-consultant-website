@@ -1,0 +1,15 @@
+.popular-faqs {
+  margin-bottom: clamp(3rem, 5vw, 4.5rem);
+  padding-bottom: clamp(2.5rem, 4vw, 3.5rem);
+  border-bottom: 1px solid var(--color-chocolate-border);
+}
+
+.popular-faqs__header {
+  margin-bottom: 1.75rem;
+}
+
+.popular-faqs__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
